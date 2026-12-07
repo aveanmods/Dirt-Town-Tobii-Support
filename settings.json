@@ -1,0 +1,11 @@
+{
+  "HorizontalSensitivity": 1.0,
+  "VerticalSensitivity": 1.0,
+  "InvertHorizontal": false,
+  "InvertVertical": false,
+  "HorizontalEnabled": true,
+  "VerticalEnabled": true,
+  "TrackingKey": "F10"
+}
+
+
